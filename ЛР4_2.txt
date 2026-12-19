@@ -1,0 +1,7 @@
+@startuml
+start
+:b := sqrt((a/2)^2 + h^2);
+:P := a + 2*b;
+:return P;
+stop
+@enduml

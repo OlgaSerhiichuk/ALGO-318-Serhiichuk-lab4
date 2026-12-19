@@ -1,0 +1,11 @@
+@startuml
+start
+:ввести a, h;
+if (a>0 і h>0 і в діапазоні) then (так)
+  :виклик TriangleP(a,h);
+  :вивести P;
+else
+  :повідомлення про помилку;
+endif
+stop
+@enduml

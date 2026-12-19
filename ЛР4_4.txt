@@ -1,0 +1,15 @@
+@startuml
+start
+repeat
+  :меню;
+  :ввести menu;
+  switch (menu)
+  case (1) :task_proc30();
+  case (2) :task_proc41();
+  case (3) :task_proc22();
+  case (4) :task_int22();
+  case (-1) :Exit;
+  endswitch
+repeat while (menu != -1)
+stop
+@enduml

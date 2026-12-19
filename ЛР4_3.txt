@@ -1,0 +1,16 @@
+@startuml
+start
+:вивести підказку;
+:ввести N;
+if (cin.fail?) then (так)
+  :очистити потік;
+  :return false;
+  stop
+endif
+if (0 <= N <= 86399) then (так)
+  :return true;
+else
+  :return false;
+endif
+stop
+@enduml
